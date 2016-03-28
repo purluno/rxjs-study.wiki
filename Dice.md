@@ -6,6 +6,7 @@
 
 주사위를 1회 던지는 observable인 `diceRoll`을 만들었다.
 300~300ms 후에 1~6의 값을 하나 만들거나 약 45.5% 확률로 실패 에러를 발생시킨다.
+`setTimeout(...)`을 이용해 비동기로 일정시간 후에 값이나 에러를 발생시키도록 했다.
 
 * [Rx.Observable.create](http://reactivex.io/documentation/operators/create.html)
 * [Rx.Observable.subscribe](http://reactivex.io/documentation/operators/subscribe.html)
