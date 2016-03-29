@@ -2,4 +2,5 @@
 
 ## Examples
 
+[[Benchmark|benchmark]]
 [[Dice|dice]]
