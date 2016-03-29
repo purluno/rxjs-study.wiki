@@ -59,8 +59,8 @@
 
 <https://github.com/purluno/rxjs-study/blob/master/dice/dice7.js>
 
-`.interval()`과 `.map(...)`, `.zip(...)`을 이용해 각 주사위 굴림에 번호를 부여했다. `.interval(ms)`은 원래 일정 시간 간격으로 0부터 +1씩 순차적으로 증가하는 정수를 발생시키는 observable이다. 여기서는 시간 지정을 안했기 때문에 즉시 정수가 출력된다. `.map(...)`으로 interval 값을 1씩 더해서 1부터 시작하는 효과를 줬다. `.zip(...)`으로 번호와 주사위 굴림 값, 소요시간을 결합한 object를 만들어낸다.
+`.interval()`과 `.skip(1)`, `.zip(...)`을 이용해 각 주사위 굴림에 번호를 부여했다. `.interval(ms)`은 원래 일정 시간 간격으로 0부터 +1씩 순차적으로 증가하는 정수를 발생시키는 observable이다. 여기서는 시간 지정을 안했기 때문에 즉시 정수가 출력된다. `.skip(1)`으로 interval의 처음 값 0을 생략하고 1부터 시작하게 했다. `.zip(...)`으로 번호와 주사위 굴림 값, 소요시간을 결합한 object를 만들어낸다.
 
 * [Rx.Observable.interval](http://reactivex.io/documentation/operators/interval.html)
-* [Rx.Observable.map](http://reactivex.io/documentation/operators/map.html)
+* [Rx.Observable.skip](http://reactivex.io/documentation/operators/skip.html)
 * [Rx.Observable.zip](http://reactivex.io/documentation/operators/zip.html)
