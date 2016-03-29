@@ -8,7 +8,7 @@
 `.from(function*)`이 가장 빨랐다. `.generate(...)`는 근소하게 느려서 2등.
 `.just(null).doWhile(...)`은 앞의 두 방법에 비해 2배 가량 느렸다.
 `.interval()`은 앞의 세 방법보다 몇 자릿수 이상 더 걸릴 정도로 느려서 소스코드에서 주석 처리 해놨다.
-아마 setInterval을 썼을 것 같다. 다음은 실행 결과 예시 화면이다.
+아마 `setInterval()`을 썼을 것 같다. 다음은 실행 결과 예시 화면이다.
 
 ```
 {"name":".generate()","result":{"value":"epo2s","interval":978}}
