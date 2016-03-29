@@ -33,6 +33,7 @@
 
 `Rx.Observable.create(...)`는 `.take()`로 제한을 걸어도 무한루프에 들어가서 벤치마크에서 제외했다.
 
+* [Rx.Observable.concat](http://reactivex.io/documentation/operators/concat.html)
 * [Rx.Observable.do](http://reactivex.io/documentation/operators/do.html)
 * [Rx.Observable.doWhile (repeat)](http://reactivex.io/documentation/operators/repeat.html)
 * [Rx.Observable.from](http://reactivex.io/documentation/operators/from.html)
