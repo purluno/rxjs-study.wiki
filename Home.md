@@ -2,5 +2,5 @@
 
 ## Examples
 
-[[Benchmark|benchmark]]
-[[Dice|dice]]
+* [[Benchmark]]
+* [[Dice]]
